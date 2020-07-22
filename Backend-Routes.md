@@ -9,8 +9,8 @@
 *    `POST /api/users` - Sign up
 
 ### `session`
-* `POST /api/session - log in`
-* `DELETE /api/session - log out`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
 ### `projects`
 * `GET /api/projects` - return all projects
@@ -20,5 +20,5 @@
 * `DELETE /api/chirps/:id` - remove a project
 
 ### `comments`
-* `POST /api/projects/project_id/comment - comment on a project`
-* `DELETE /api/projects/project_id/comment - id`
+* `POST /api/projects/project_id/comment` - comment on a project
+* `DELETE /api/projects/project_id/comment` - id
