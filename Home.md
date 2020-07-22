@@ -1,3 +1,3 @@
 Welcome to the Kindler wiki!
 
-# Kindler Design Documentats
+# Kindler Design Documents
