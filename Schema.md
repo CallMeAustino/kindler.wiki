@@ -39,6 +39,6 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-`author_id` references `users`
-`project_id` references `projects`
-index on `author_id, project_id, unique: true`
+* `author_id` references `users`
+* `project_id` references `projects`
+* index on `author_id, project_id, unique: true`
