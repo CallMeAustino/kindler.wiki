@@ -2,10 +2,10 @@
 
 ## API Endpoints
 
-### users
+### `users`
 
-### session
+### `session`
 
-### projects
+### `projects`
 
-### comments
+### `comments`
