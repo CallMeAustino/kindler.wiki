@@ -22,16 +22,43 @@
                   }
               },
               Users: {
-              }
+                 1: {
+                    id: 1,
+                    username: 'king_kafele42',
+                    authored_comments: [1,3,5,6],
+                    created_projects: [1],
+                    backed_projects: [2]
+                 }, 
+                 2: {
+                    id: 2,
+                    username: 'kangaroo_andy2',
+                    authored_comments: [2,4,6,7],
+                    created_projects: [2],
+                    backed_projects: [1]
+                    }
+              },
               Comments: {
+                  1: {
+                    id: 1,
+                    body: 'This is a great idea!',
+                    commenter_id: 1,
+                    project_id: 2
+                  }
+                  2: {
+                    id: 2,
+                    body: 'Shut up and take my money!',
+                    commenter_id: 2,
+                    project_id: 1
+                  }
               }
     }
     UI: {
       loading: true/false
     },
     Errors: {
+       login: ["Incorrect username/password combination"],
+       projectForm: ["Project title/description cannot be blank"]
     },
-    Session: {
-    }
+    Session: { currentUserId: 1 }
 }
 ```
