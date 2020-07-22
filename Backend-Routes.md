@@ -13,11 +13,11 @@
 * `DELETE /api/session - log out`
 
 ### `projects`
-* `GET /api/projects - return all projects`
-* `GET /api/projects/:id` - returns project`
-* `POST /api/chirps` - create a project`
-* `PATCH /api/chirps/:id` - edit a project`
-* `DELETE /api/chirps/:id` - remove a project`
+* `GET /api/projects` - return all projects
+* `GET /api/projects/:id` - returns project
+* `POST /api/chirps` - create a project
+* `PATCH /api/chirps/:id` - edit a project
+* `DELETE /api/chirps/:id` - remove a project
 
 ### `comments`
 * `POST /api/projects/project_id/comment - comment on a project`
