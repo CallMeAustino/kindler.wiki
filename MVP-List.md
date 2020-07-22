@@ -19,16 +19,16 @@
 * Users should have their own profile (SPA modal) which lists their backed projects, their created projects, and personal information pulled from the DB.
 
 ### 5. Comments (1 day)
-Users can leave comments on projects
-Users can modify their own comments
-Project owners can delete comments on their projects
+* Users can leave comments on projects
+* Users can modify their own comments
+* Project owners can delete comments on their projects
 
 
 ### 6. Search (1 day)
-Users/demo user can search for projects in a global search bar
-Search bar includes a filter that includes search term, category, location
+* Users/demo user can search for projects in a global search bar
+* Search bar includes a filter that includes search term, category, location
 
 ### 7. Stripe Integration (1 day)
-Enable users to supply a Credit Card number that allows for a monetary amount to be pledged to a project
+* Enable users to supply a Credit Card number that allows for a monetary amount to be pledged to a project
 
 ### 8. Production README (0.5 days)
