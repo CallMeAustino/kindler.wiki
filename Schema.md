@@ -1,4 +1,4 @@
-## users
+## `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,11 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## projects
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+## `projects`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -21,7 +25,10 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## comments
+* `author_id` references `users`
+* index on `author_id`
+
+## `comments`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -31,3 +38,7 @@
 | project_id  | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+`author_id` references `users`
+`project_id` references `projects`
+index on `author_id, project_id, unique: true`
