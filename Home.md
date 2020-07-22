@@ -1,3 +1,3 @@
-Welcome to the kindler wiki!
+Welcome to the Kindler wiki!
 
-
+# Test
