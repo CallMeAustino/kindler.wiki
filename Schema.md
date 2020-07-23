@@ -19,8 +19,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
-| `author_id` | integer   | not null, indexed     |
-| `description`| text      | not null              |
+| `author_id` | integer   | not null, indexed, foreign key     |
+| `description`| text     | not null              |
 | `category`  | string    | not null              |
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
@@ -34,8 +34,9 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `body`      | text      | not null              |
-| `author_id` | integer   | not null, indexed     |
-| `project_id`| integer   | not null, indexed     |
+| `author_id` | integer   | not null, indexed, foreign key     |
+| `project_id`| integer   | not null, foreign key     |
+| `comment_id`| integer   | foreign key
 | `created_at`| datetime  | not null              |
 | `updated_at`| datetime  | not null              |
 
