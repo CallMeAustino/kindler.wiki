@@ -20,5 +20,5 @@
 * `DELETE /api/project/:id` - remove a project
 
 ### `comments`
-* `POST /api/projects/project_id/comment` - comment on a project
-* `DELETE /api/projects/project_id/comment` - id
+* `POST /api/projects/:project_id/comment` - comment on a project
+* `DELETE /api/projects/:project_id/comment` - id
