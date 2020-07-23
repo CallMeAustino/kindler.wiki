@@ -15,7 +15,7 @@
                      id: 2,
                      name: 'Beethoven, a Story about My Dog',
                      description: 'Please help me realize my dream of making a movie about my dog.',
-                     category: 'film',
+                     category: 'Film',
                      author_id: 2,
                      backer_ids: [1,3,4,5,6],
                      comment_ids: [2,4,6,8,10]
