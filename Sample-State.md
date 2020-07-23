@@ -1,7 +1,7 @@
 ```
 {
-    Entities: {
-              Projects: {
+    entities: {
+              projects: {
                   1: {
                      id: 1,
                      name: 'Momopoly: Monopoly for Moms!',
@@ -21,7 +21,7 @@
                      comment_id: [2,4,6,8,10]
                   }
               },
-              Users: {
+             users: {
                  1: {
                     id: 1,
                     username: 'king_kafele42',
@@ -37,7 +37,7 @@
                     backed_projects: [1]
                     }
               },
-              Comments: {
+              comments: {
                   1: {
                     id: 1,
                     body: 'This is a great idea!',
@@ -52,13 +52,13 @@
                   }
               }
     }
-    UI: {
+    ui: {
       loading: true/false
     },
-    Errors: {
+    errors: {
        login: ["Incorrect username/password combination"],
        projectForm: ["Project title/description cannot be blank"]
     },
-    Session: { currentUserId: 1 }
+    session: { currentUserId: 1 }
 }
 ```
