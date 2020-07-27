@@ -43,3 +43,15 @@
 * `author_id` references `users`
 * `project_id` references `projects`
 * index on `author_id, project_id
+
+## 'project backers'
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| project_id  | integer   | not null, foreign key |
+| backer_id   | integer   | not null, foreign key |
+| amount      | integer   | not null              |
+
+* `project_id` references `projects`
+* `backer_id` references `users`
