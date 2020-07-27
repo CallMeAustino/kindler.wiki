@@ -44,7 +44,7 @@
 * `project_id` references `projects`
 * index on `author_id, project_id
 
-## 'project backers'
+## `project backers`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
