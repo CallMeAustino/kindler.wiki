@@ -15,9 +15,9 @@ The following routes defined in `Main`, will render components between `NavBar` 
    * `SessionForm`
 * `/category?` 
    * `Category` (Will I need a component for each category?)
-* `/category/user/project_name`
+* `/category/user/:projectName/name`
    * `ProjectComponent`
-* `/category/user/project_name/edit`
+* `/category/user/:projectName/edit`
    * `ProjectForm`
 
 QUESTIONS: 
