@@ -52,6 +52,8 @@
 | project_id  | integer   | not null, foreign key |
 | backer_id   | integer   | not null, foreign key |
 | amount      | integer   | not null              |
+| `created_at`| datetime  | not null              |
+| `updated_at`| datetime  | not null              |
 
 * `project_id` references `projects`
 * `backer_id` references `users`
