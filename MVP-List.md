@@ -14,14 +14,13 @@
 * Comments can be left on the project page by anyone, and deleted by the project owner or the owner of the comment only
 
 
-### 4. Users (2 days)
-* Logged in users can create projects, edit their own projects, back projects and leave comments on projects 
-* Users profile lists backed projects, created projects, and personal information
+### 4. Backing Projects & Rewards (2 days)
+* Logged in users should be able to "back" projects monetarily 
+* Users should be assigned a "reward" based on criteria detailed by project creator
 
-### 5. Comments (1 day)
-* Users can leave comments on projects
-* Users can modify their own comments
-* Project owners can delete comments on their projects
+### 5. Categories/Explore(1 day)
+* Users should be able to browse by category (Arts, Comics, Crafts etc)
+* Users should be able to browse by collections (Projects we Love, Just Launched, Nearly Funded)
 
 
 ### 6. Search (1 day)
